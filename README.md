@@ -134,7 +134,7 @@ Everything profiled for OpenProject is published on APIs.io rather than in this 
 - [OpenProject Workspace API](https://apis.io/apis/openproject/openproject-workspace-api/) — The Workspace API from OpenProject — 1 operation(s) for workspace.
 - [OpenProject Workspaces API](https://apis.io/apis/openproject/openproject-workspaces-api/) — Workspaces are containers for resources to be worked on and people with sets of permissions that work on the former. There is no actual workspace resource…
 - [OpenProject O Auth2 API](https://apis.io/apis/openproject/openproject-oauth2-api/) — TBD
-- [OpenProject User Preferences API](https://apis.io/apis/openproject/openproject-user-preferences-api/) — The user preferences endpoints return collections or single entities of type `UserPreferences`.
+- [OpenProject User Preferences API](https://apis.io/apis/openproject/openproject-user-preferences-api/) — The user preferences endpoints return collections or single entities of type `UserPreferences`. The following tables list the different properties of…
 
 ### Published properties
 
@@ -144,7 +144,44 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Openproject Agentic Access](https://apis.io/agentic-access/openproject/openproject-agentic-access/)
+- [OpenProject Agentic Access](https://apis.io/agentic-access/openproject/openproject-agentic-access/)
+
+#### JSON Schema (130)
+
+The data models the API reads and writes.
+
+- [ActivityCommentWriteModel](https://apis.io/schemas/openproject/openproject-activity-comment-write-model/)
+- [ActivityModel](https://apis.io/schemas/openproject/openproject-activity-model/)
+- [AttachmentModel](https://apis.io/schemas/openproject/openproject-attachment-model/)
+- [Attachments_Model](https://apis.io/schemas/openproject/openproject-attachments-model/)
+- [Available_projects_for_time_entriesModel](https://apis.io/schemas/openproject/openproject-available-projects-for-time-entries-model/)
+- [Available_projects_for_versionsModel](https://apis.io/schemas/openproject/openproject-available-projects-for-versions-model/)
+- [Available_projects_for_work_packageModel](https://apis.io/schemas/openproject/openproject-available-projects-for-work-package-model/)
+- [BudgetModel](https://apis.io/schemas/openproject/openproject-budget-model/)
+- [Budgets_by_ProjectModel](https://apis.io/schemas/openproject/openproject-budgets-by-project-model/)
+- [Categories_by_WorkspaceModel](https://apis.io/schemas/openproject/openproject-categories-by-workspace-model/)
+- [CategoryModel](https://apis.io/schemas/openproject/openproject-category-model/)
+- [ConfigurationModel](https://apis.io/schemas/openproject/openproject-configuration-model/)
+- [CustomActionModel](https://apis.io/schemas/openproject/openproject-custom-action-model/)
+- [CustomOptionModel](https://apis.io/schemas/openproject/openproject-custom-option-model/)
+- [DayCollectionModel](https://apis.io/schemas/openproject/openproject-day-collection-model/)
+- [DayModel](https://apis.io/schemas/openproject/openproject-day-model/)
+- [DocumentModel](https://apis.io/schemas/openproject/openproject-document-model/)
+- [DocumentsModel](https://apis.io/schemas/openproject/openproject-documents-model/)
+- [EmojiReactionModel](https://apis.io/schemas/openproject/openproject-emoji-reaction-model/)
+- [EmojiReactions_Model](https://apis.io/schemas/openproject/openproject-emoji-reactions-model/)
+- [Example_FormModel](https://apis.io/schemas/openproject/openproject-example-form-model/)
+- [Example_SchemaModel](https://apis.io/schemas/openproject/openproject-example-schema-model/)
+- [FileLinkCollectionReadModel](https://apis.io/schemas/openproject/openproject-file-link-collection-read-model/)
+- [FileLinkReadModel](https://apis.io/schemas/openproject/openproject-file-link-read-model/)
+- [FileUploadForm](https://apis.io/schemas/openproject/openproject-file-upload-form/)
+- …and 105 more published on APIs.io
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Openproject Context](https://apis.io/jsonld/openproject/openproject-context/)
 
 #### Collections (62)
 
@@ -177,32 +214,69 @@ Postman and Open Collection request collections.
 - [OpenProject API V3 (Stable) Actions & Capabilities OAuth 2 API](https://apis.io/collections/openproject/open-openproject-oauth-2-api/)
 - …and 37 more published on APIs.io
 
+#### Overlays (62)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [OpenProject Actions Capabilities Api Phrasing Overlay](https://apis.io/overlays/openproject/openproject-actions-capabilities-api-phrasing-overlay/)
+- [OpenProject Activities Api Phrasing Overlay](https://apis.io/overlays/openproject/openproject-activities-api-phrasing-overlay/)
+- [OpenProject Attachments Api Phrasing Overlay](https://apis.io/overlays/openproject/openproject-attachments-api-phrasing-overlay/)
+- [OpenProject Budgets Api Phrasing Overlay](https://apis.io/overlays/openproject/openproject-budgets-api-phrasing-overlay/)
+- [OpenProject Categories Api Phrasing Overlay](https://apis.io/overlays/openproject/openproject-categories-api-phrasing-overlay/)
+- [OpenProject Collections Api Phrasing Overlay](https://apis.io/overlays/openproject/openproject-collections-api-phrasing-overlay/)
+- [OpenProject Configuration Api Certification Overlay](https://apis.io/overlays/openproject/openproject-configuration-api-certification-overlay/)
+- [OpenProject Configuration Api Phrasing Overlay](https://apis.io/overlays/openproject/openproject-configuration-api-phrasing-overlay/)
+- [OpenProject Custom Actions Api Phrasing Overlay](https://apis.io/overlays/openproject/openproject-custom-actions-api-phrasing-overlay/)
+- [OpenProject Custom Field Items Api Phrasing Overlay](https://apis.io/overlays/openproject/openproject-custom-field-items-api-phrasing-overlay/)
+- [OpenProject Custom Fields Api Phrasing Overlay](https://apis.io/overlays/openproject/openproject-custom-fields-api-phrasing-overlay/)
+- [OpenProject Custom Options Api Phrasing Overlay](https://apis.io/overlays/openproject/openproject-custom-options-api-phrasing-overlay/)
+- [OpenProject Documents Api Phrasing Overlay](https://apis.io/overlays/openproject/openproject-documents-api-phrasing-overlay/)
+- [OpenProject Emojireactions Api Phrasing Overlay](https://apis.io/overlays/openproject/openproject-emojireactions-api-phrasing-overlay/)
+- [OpenProject Favorites Api Phrasing Overlay](https://apis.io/overlays/openproject/openproject-favorites-api-phrasing-overlay/)
+- [OpenProject File Links Api Phrasing Overlay](https://apis.io/overlays/openproject/openproject-file-links-api-phrasing-overlay/)
+- [OpenProject Forms Api Phrasing Overlay](https://apis.io/overlays/openproject/openproject-forms-api-phrasing-overlay/)
+- [OpenProject Grids Api Phrasing Overlay](https://apis.io/overlays/openproject/openproject-grids-api-phrasing-overlay/)
+- [OpenProject Groups Api Phrasing Overlay](https://apis.io/overlays/openproject/openproject-groups-api-phrasing-overlay/)
+- [OpenProject Help Texts Api Phrasing Overlay](https://apis.io/overlays/openproject/openproject-help-texts-api-phrasing-overlay/)
+- [OpenProject Meetings Api Phrasing Overlay](https://apis.io/overlays/openproject/openproject-meetings-api-phrasing-overlay/)
+- [OpenProject Memberships Api Phrasing Overlay](https://apis.io/overlays/openproject/openproject-memberships-api-phrasing-overlay/)
+- [OpenProject News Api Phrasing Overlay](https://apis.io/overlays/openproject/openproject-news-api-phrasing-overlay/)
+- [OpenProject Notifications Api Phrasing Overlay](https://apis.io/overlays/openproject/openproject-notifications-api-phrasing-overlay/)
+- [OpenProject Oauth2 Api Phrasing Overlay](https://apis.io/overlays/openproject/openproject-oauth2-api-phrasing-overlay/)
+- …and 37 more published on APIs.io
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [OpenProject API Rules](https://apis.io/rules/openproject/openproject-rules/)
+
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Openproject Authentication](https://apis.io/security/openproject/openproject-authentication/)
-- [Openproject Domain Security](https://apis.io/security/openproject/openproject-domain-security/)
-- [Openproject Vulnerability Disclosure](https://apis.io/security/openproject/openproject-vulnerability-disclosure/)
+- [OpenProject Authentication](https://apis.io/security/openproject/openproject-authentication/)
+- [OpenProject Domain Security](https://apis.io/security/openproject/openproject-domain-security/)
+- [OpenProject Vulnerability Disclosure](https://apis.io/security/openproject/openproject-vulnerability-disclosure/)
 
 #### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Openproject Plans Pricing](https://apis.io/plans/openproject/openproject-plans-pricing/)
-- [Openproject Price Estimates](https://apis.io/plans/openproject/openproject-price-estimates/)
+- [OpenProject Plans Pricing](https://apis.io/plans/openproject/openproject-plans-pricing/)
+- [OpenProject Price Estimates](https://apis.io/plans/openproject/openproject-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Openproject Rate Limits](https://apis.io/rate-limits/openproject/openproject-rate-limits/)
+- [OpenProject Rate Limits](https://apis.io/rate-limits/openproject/openproject-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Openproject Finops](https://apis.io/finops/openproject/openproject-finops/)
+- [OpenProject Finops](https://apis.io/finops/openproject/openproject-finops/)
 
 ## Where to find this API
 
@@ -210,24 +284,28 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.openproject.org)
 - [Documentation](https://www.openproject.org/docs/)
+- [Getting started](https://www.openproject.org/docs/getting-started)
 - [Pricing](https://www.openproject.org/pricing/)
-- [Support](https://www.openproject.org/docs/support/)
+- [Changelog](https://www.openproject.org/docs/release-notes/)
 - [Blog](https://www.openproject.org/feed.xml)
+- [Security](https://www.openproject.org/docs/security-and-privacy/statement-on-security/)
+- [Terms of service](https://www.openproject.org/de/rechtliches/nutzungsbedingungen/)
+- [Privacy policy](https://www.openproject.org/legal/privacy/)
 
 ## API Evangelist rating
 
-**Kin Score 39.1** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 43.8** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 66.1 |
-| Contract quality | 54.3 |
-| Contract governance | 0.0 |
-| Operational transparency | 36.8 |
+| Contract quality | 61.2 |
+| Contract governance | 13.6 |
+| Operational transparency | 42.9 |
 | Developer ergonomics | 23.8 |
-| Access clarity | 48.7 |
+| Access clarity | 51.1 |
 
-**Agent readiness 30.6** — agent-ready
+**Agent readiness 31.4** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -250,6 +328,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 17.6** — Horizontal (data, software, accessibility, platform)
 
